@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_listing_prep_glm",
+  "source_file": "SAS_proj_2.sas",
+  "source_blob_sha": "e65b4b989e45fbb0524c5182a3424a179eaa4f33",
+  "source_commit": "8eb5db45f8709c8a3c08af1318da8ed17bd94c11",
+  "notes": "Data prep, Box-Cox transform, rough GLM and GLMSELECT lasso (lines 9-92); PROC IMPORT replaced by a synthetic 80-row stand-in for final1.csv in autoexec.sas"
+}

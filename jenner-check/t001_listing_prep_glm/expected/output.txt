@@ -1,0 +1,190 @@
+                                                   The Jenner System             09:19 Wednesday, December 9, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information                                                 
+
+Class                     Levels  Values                                                                                
+----------------------  --------  --------------------------------------------------------------------------------------
+host_response_time             4  unsure within a day within a few hours within an hour                                 
+host_is_superhost              2  0 1                                                                                   
+host_identity_verified         2  0 1                                                                                   
+room_type                      3  Entire home/apt Private room Shared room                                              
+has_availability               1  1                                                                                     
+instant_bookable               2  0 1                                                                                   
+district                      16  Baoshan Changning Chongming Fengxian Hongkou Huangpu Jiading Jing_an Jinshan Minhang  
+                                  Pudong Putuo Qingpu Songjiang Xuhui Yangpu                                            
+bathrooms_shared               3  0 1 2                                                                                 
+bathrooms_half                 2  0 1                                                                                   
+deslang                        2  en zh                                                                                 
+hostlang                       2  en zh                                                                                 
+
+                                         Number of Observations Read        77
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                            Dependent Variable: boxcox_price                     
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  34      0.79620480   0.02341779     13.03    <.0001
+                       Error                  25      0.04492764   0.00179711                    
+                       Corrected Total        59      0.84113244                                 
+
+                                    R-Square  Coeff Var  Root MSE  boxcox_price Mean
+                                    --------  ---------  --------  -----------------
+                                    0.946587   1.527862  0.042392           2.774614
+
+                   Source                             DF   Type I SS  Mean Square   F Value    Pr > F
+                   ---------------------------  --------  ----------  -----------  --------  --------
+                   host_response_time                  3  0.05328032   0.01776011      9.88    0.0002
+                   room_type                           2  0.00434583   0.00217292      1.21    0.3153
+                   deslang                             1  0.02030892   0.02030892     11.30    0.0025
+                   hostlang                            0  0.00000000            .         .         .
+                   price                               1  0.64992865   0.64992865    361.65    <.0001
+                   bedrooms                            0  0.00000000            .         .         .
+                   beds                                1  0.00059311   0.00059311      0.33    0.5708
+                   host_is_superhost                   0  0.00000000            .         .         .
+                   host_identity_verified              1  0.00036171   0.00036171      0.20    0.6576
+                   has_availability                    0  0.00000000            .         .         .
+                   instant_bookable                    0  0.00000000            .         .         .
+                   bathrooms_num                       0  0.00000000            .         .         .
+                   bathrooms_shared                    0  0.00000000            .         .         .
+                   bathrooms_half                      0  0.00000000            .         .         .
+                   amenities_num                       1  0.00001726   0.00001726      0.01    0.9227
+                   minimum_nights                      1  0.00252987   0.00252987      1.41    0.2466
+                   accommodates                        1  0.00093383   0.00093383      0.52    0.4777
+                   review_scores_accuracy              0  0.00000000            .         .         .
+                   review_scores_cleanliness           1  0.00006656   0.00006656      0.04    0.8489
+                   review_scores_checkin               0  0.00000000            .         .         .
+                   review_scores_communication         0  0.00000000            .         .         .
+                   review_scores_location              0  0.00000000            .         .         .
+                   review_scores_value                 1  0.00108585   0.00108585      0.60    0.4443
+                   price_std                           1  0.00036608   0.00036608      0.20    0.6556
+                   hostscore                           1  0.00240851   0.00240851      1.34    0.2579
+                   review_avg                          0  0.00000000            .         .         .
+                   last_vacant_duration                1  0.00414793   0.00414793      2.31    0.1412
+                   cummulation_duration                1  0.00900323   0.00900323      5.01    0.0343
+                   age                                 1  0.02783771   0.02783771     15.49    0.0006
+                   host_response_rate_num              0  0.00000000            .         .         .
+                   host_acceptance_rate_num            0  0.00000000            .         .         .
+                   district                           15  0.01898943   0.00126596      0.70    0.7573
+
+                  Source                             DF  Type III SS  Mean Square   F Value    Pr > F
+                  ---------------------------  --------  -----------  -----------  --------  --------
+                  host_response_time                  0   0.00000000            .         .         .
+                  room_type                           0   0.00000000            .         .         .
+                  deslang                             1   0.00018177   0.00018177      0.10    0.7531
+                  hostlang                            0   0.00000000            .         .         .
+                  price                               1   0.43948742   0.43948742    244.55    <.0001
+                  bedrooms                            0   0.00000000            .         .         .
+                  beds                                1   0.00079145   0.00079145      0.44    0.5130
+                  host_is_superhost                   0   0.00000000            .         .         .
+                  host_identity_verified              1   0.00009828   0.00009828      0.05    0.8170
+                  has_availability                    0   0.00000000            .         .         .
+                  instant_bookable                    0   0.00000000            .         .         .
+                  bathrooms_num                       0   0.00000000            .         .         .
+                  bathrooms_shared                    0   0.00000000            .         .         .
+                  bathrooms_half                      0   0.00000000            .         .         .
+                  amenities_num                       1   0.00132177   0.00132177      0.74    0.3993
+                  minimum_nights                      0   0.00000000            .         .         .
+                  accommodates                        1   0.00004484   0.00004484      0.02    0.8758
+                  review_scores_accuracy              0   0.00000000            .         .         .
+                  review_scores_cleanliness           1   0.00213494   0.00213494      1.19    0.2861
+                  review_scores_checkin               0   0.00000000            .         .         .
+                  review_scores_communication         0   0.00000000            .         .         .
+                  review_scores_location              0   0.00000000            .         .         .
+                  review_scores_value                 1   0.00178694   0.00178694      0.99    0.3282
+                  price_std                           1   0.00060512   0.00060512      0.34    0.5669
+                  hostscore                           1   0.00250210   0.00250210      1.39    0.2491
+                  review_avg                          0   0.00000000            .         .         .
+                  last_vacant_duration                1   0.00015207   0.00015207      0.08    0.7735
+                  cummulation_duration                1   0.01688566   0.01688566      9.40    0.0052
+                  age                                 1   0.01101967   0.01101967      6.13    0.0204
+                  host_response_rate_num              0   0.00000000            .         .         .
+                  host_acceptance_rate_num            0   0.00000000            .         .         .
+                  district                           15   0.01898943   0.00126596      0.70    0.7573
+
+                                                   The Jenner System             09:19 Wednesday, December 9, 2026     2
+
+                                                The GLMSELECT Procedure
+
+
+                                                   Model Information           
+
+                                        Data Set                   WORK.TEMP4  
+                                        Dependent Variable         boxcox_price
+                                        Selection Method           LASSO       
+                                        Stop Criterion             AIC         
+                                        Choose Criterion           AIC         
+                                        Effect Hierarchy Enforced  None        
+
+                                         Number of Observations Read        77
+                                         Number of Observations Used        60
+
+                                                Class Level Information                                                 
+
+Class                     Levels  Values                                                                                
+----------------------  --------  --------------------------------------------------------------------------------------
+host_response_time             4  unsure within a day within a few hours within an hour                                 
+host_is_superhost              2  0 1                                                                                   
+host_identity_verified         2  0 1                                                                                   
+room_type                      3  Entire home/apt Private room Shared room                                              
+has_availability               1  1                                                                                     
+instant_bookable               2  0 1                                                                                   
+district                      16  Baoshan Changning Chongming Fengxian Hongkou Huangpu Jiading Jing_an Jinshan Minhang  
+                                  Pudong Putuo Qingpu Songjiang Xuhui Yangpu                                            
+bathrooms_shared               3  0 1 2                                                                                 
+bathrooms_half                 2  0 1                                                                                   
+deslang                        2  en zh                                                                                 
+hostlang                       2  en zh                                                                                 
+
+                                                       Dimensions               
+
+                                        Number of Effects                     33
+                                        Number of Effects after Splits        61
+                                        Number of Parameters                  61
+
+                                                LASSO Selection Summary                           
+
+                         Step  Effect Entered        Effect Removed  Number Effects In         AIC
+                     --------  --------------------  --------------  -----------------  ----------
+                            0  Intercept                                             1   -192.0410
+                            1  price                                                 2   -303.5571
+                            2  district_Putuo                                        3   -303.8958
+                            3  cummulation_duration                                  4  -306.7109*
+
+                                              * Optimal Value of Criterion
+
+                               Selection stopped at a local minimum of the AIC criterion.
+
+                                                     Selected Model                       
+
+                              The selected model is the model at the last step (Step 3).  
+                              Effects: Intercept price cummulation_duration district_Putuo
+
+                                                  Analysis of Variance                      
+
+                            Source                 DF  Sum of Squares  Mean Square   F Value
+                            ---------------  --------  --------------  -----------  --------
+                            Model                   3         0.72856      0.24285    120.81
+                            Error                  56         0.11257      0.00201          
+                            Corrected Total        59         0.84113                       
+
+                                               Root MSE           0.04484
+                                               Dependent Mean     2.77461
+                                               R-Square            0.8662
+                                               Adj R-Sq            0.8590
+                                               AIC             -306.71088
+                                               AICC            -305.59977
+                                               SBC             -360.33351
+
+                                                  Parameter Estimates             
+
+                                      Parameter                   DF      Estimate
+                                      --------------------  --------  ------------
+                                      Intercept                    1      2.590560
+                                      price                        1      0.000381
+                                      cummulation_duration         1  -0.000009674
+                                      district_Putuo               1     -0.018978
+
+
