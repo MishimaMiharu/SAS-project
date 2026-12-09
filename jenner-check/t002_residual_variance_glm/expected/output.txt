@@ -1,0 +1,105 @@
+                                                   The Jenner System             09:19 Wednesday, December 9, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information     
+
+                                           Class            Levels  Values  
+                                           -------------  --------  --------
+                                           bathrooms_reg         2  0 1     
+                                           room_type_reg         3  0 1 2   
+                                           district_reg          3  1 2 3   
+
+                                         Number of Observations Read        65
+                                         Number of Observations Used        65
+
+                                                   The GLM Procedure
+                                            Dependent Variable: boxcox_price                     
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  18      0.29933363   0.01662965      1.20    0.2969
+                       Error                  46      0.63501047   0.01380458                    
+                       Corrected Total        64      0.93434411                                 
+
+                                    R-Square  Coeff Var  Root MSE  boxcox_price Mean
+                                    --------  ---------  --------  -----------------
+                                    0.320368   4.233565  0.117493           2.775270
+
+            Source                                           DF   Type I SS  Mean Square   F Value    Pr > F
+            -----------------------------------------  --------  ----------  -----------  --------  --------
+            log_accommodates                                  1  0.01306939   0.01306939      0.95    0.3356
+            room_type_reg                                     2  0.05180426   0.02590213      1.88    0.1647
+            bathrooms_reg                                     0  0.00000000            .         .         .
+            log_price_std                                     1  0.00811272   0.00811272      0.59    0.4472
+            amenities_num                                     1  0.01514534   0.01514534      1.10    0.3004
+            e_review_scores_location                          0  0.00000000            .         .         .
+            log_hostscore                                     1  0.00839348   0.00839348      0.61    0.4395
+            district_reg                                      2  0.00100895   0.00050448      0.04    0.9641
+            log_accommodates*room_type_reg                    2  0.06694769   0.03347384      2.42    0.0997
+            log_accommodates*bathrooms_reg                    0  0.00000000            .         .         .
+            e_review_scores_location*district_reg             2  0.06095867   0.03047934      2.21    0.1214
+            bathrooms_reg*district_reg                        2  0.03230315   0.01615158      1.17    0.3194
+            log_accommodates*log_price_std                    1  0.00009731   0.00009731      0.01    0.9335
+            log_accommodates*log_hostscore                    1  0.01128648   0.01128648      0.82    0.3706
+            log_price_std*log_hostscore                       1  0.02022293   0.02022293      1.46    0.2323
+            log_accommodates*e_review_scores_location         0  0.00000000            .         .         .
+            log_price_std*amenities_num                       1  0.00998324   0.00998324      0.72    0.3995
+
+           Source                                           DF  Type III SS  Mean Square   F Value    Pr > F
+           -----------------------------------------  --------  -----------  -----------  --------  --------
+           log_accommodates                                  2   0.04254017   0.02127009      1.54    0.2251
+           room_type_reg                                     0   0.00000000            .         .         .
+           bathrooms_reg                                     2   1.70344696   0.85172348     61.70    <.0001
+           log_price_std                                     1   0.01633211   0.01633211      1.18    0.2824
+           amenities_num                                     1   0.01204756   0.01204756      0.87    0.3551
+           e_review_scores_location                          2   0.78165976   0.39082988     28.31    <.0001
+           log_hostscore                                     1   0.00031788   0.00031788      0.02    0.8800
+           district_reg                                      2   0.00807710   0.00403855      0.29    0.7477
+           log_accommodates*room_type_reg                    0   0.00000000            .         .         .
+           log_accommodates*bathrooms_reg                    0   0.00000000            .         .         .
+           e_review_scores_location*district_reg             2   0.00608928   0.00304464      0.22    0.8029
+           bathrooms_reg*district_reg                        2   0.04480282   0.02240141      1.62    0.2084
+           log_accommodates*log_price_std                    1   0.00357427   0.00357427      0.26    0.6133
+           log_accommodates*log_hostscore                    1   0.00406313   0.00406313      0.29    0.5901
+           log_price_std*log_hostscore                       1   0.02418535   0.02418535      1.75    0.1922
+           log_accommodates*e_review_scores_location         0   0.00000000            .         .         .
+           log_price_std*amenities_num                       1   0.00998324   0.00998324      0.72    0.3995
+
+                                                   The Jenner System             09:19 Wednesday, December 9, 2026     2
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        65
+                                         Number of Observations Used        65
+
+                                                   The GLM Procedure
+                                              Dependent Variable: absr2_1                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      0.06252256   0.03126128      9.44    0.0003
+                       Error                  62      0.20524133   0.00331034                    
+                       Corrected Total        64      0.26776388                                 
+
+                                      R-Square  Coeff Var  Root MSE  absr2_1 Mean
+                                      --------  ---------  --------  ------------
+                                      0.233499   76.54456  0.057536      0.075166
+
+                           Source             DF   Type I SS  Mean Square   F Value    Pr > F
+                           -----------  --------  ----------  -----------  --------  --------
+                           fv1_1               1  0.06212543   0.06212543     18.77    <.0001
+                           fv1_1*fv1_1         1  0.00039713   0.00039713      0.12    0.7302
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          fv1_1               1   0.00027675   0.00027675      0.08    0.7734
+                          fv1_1*fv1_1         1   0.00039713   0.00039713      0.12    0.7302
+
+                                                  Parameter Estimates                     
+
+                             Parameter        Estimate  Standard Error   t Value  Pr > |t|
+                             -----------  ------------  --------------  --------  --------
+                             Intercept    -2.473029792     11.01125530     -0.22    0.8230
+                             fv1_1         2.303107148      7.96544019      0.29    0.7734
+                             fv1_1*fv1_1  -0.498726288      1.43990225     -0.35    0.7302
+
